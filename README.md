@@ -1,5 +1,5 @@
 # Greg Thomson
-## DevOps Platform Engineer | AWS & AI Enthusiast
+## Platform Engineer · AI-Augmented Infrastructure · AWS & Terraform
 
 <img align="left" src="/metrics.plugin.isocalendar.svg" alt="Commits" width="400">
 <img align="right" src="/github-metrics.svg" alt="Metrics" width="400">
@@ -12,35 +12,43 @@
 
 ---
 
-### 🎯 What I Do
+### 🤖 What I Do
 
-I architect and automate resilient AWS platforms that balance performance, cost, and developer experience. My work centers on building **Infrastructure as Code at scale**, embedding **FinOps into delivery workflows**, and exploring **practical AI applications** for platform operations.
+I build platforms where **AI agents do real operational work, safely**. Day to day that means running AWS and Terraform at scale, with agents that write infrastructure changes, open the pull requests, review plans and triage tickets. People stay in charge of anything that merges or applies.
 
-### 💪 Core Strengths
+My view: the hard part of AI in ops isn't the model. It's the **guardrails, context and feedback loops** that make an agent safe to trust with production.
 
-**Cloud Architecture** • AWS-first design with pragmatic multi-cloud experience  
-**Infrastructure as Code** • Terraform at scale with modular, reusable patterns  
-**FinOps Excellence** • Cost visibility, forecasting, and continuous optimization  
-**Platform Delivery** • CI/CD pipelines, drift detection, and automated remediation  
+### 🧠 AI in Practice
+
+**Agentic IaC** • Agents that turn a request into a Terraform change and a PR ready for review, never a silent apply  
+**AI Plan Review** • A reviewer agent reads every `terraform plan` and flags destructive, security-sensitive or surprising changes before a human approves  
+**AI Code Review** • Rolling out automated PR review and risk scoring across a GitHub org, with a measured baseline  
+**MCP & Skills** • Connecting agents to Jira, Slack, cloud APIs and internal tools via MCP servers, plus reusable Claude Code skills the team shares  
+**Ops Agents** • Self-serve helpdesk and triage agents built on n8n  
+**AI FinOps** • Tracking LLM and agent spend next to cloud cost, so AI usage gets the same cost discipline as compute
 
 ### 🔭 Current Focus
 
 ```yaml
-standardization: Building golden-path Terraform modules for platform teams
-finops_integration: Embedding cost awareness into delivery workflows (beyond dashboards)
-ai_automation: Leveraging AI to reduce operational toil and improve observability
+agent_guardrails: Policy, approval gates and audit trails for agents that touch infrastructure
+platform_skills:  Turning repeat ops work into shareable agent skills instead of runbooks
+ai_code_review:   Making automated review a trusted signal, not noise
+finops_for_ai:    Attributing model and token spend to teams, workloads and customers
 ```
 
 ### 🛠️ Tech Stack
 
-**Cloud & Infrastructure**  
-`AWS` `Terraform` `Kubernetes` `Docker` `GitHub Actions`
+**AI & Agents**  
+`Claude Code` `Claude API` `MCP` `Agent Skills` `n8n` `AI Code Review`
 
-**FinOps & Observability**  
-`CloudWatch` `Cost Optimization` `Infrastructure Monitoring` `Policy as Code`
+**Cloud & Infrastructure**  
+`AWS` `Terraform` `Kubernetes` `Docker` `GitHub Actions` `Okta`
+
+**Security, FinOps & Observability**  
+`Policy as Code` `Wiz` `Cost Attribution` `CloudWatch`
 
 **Philosophy**  
-NICKEL: *Never Inflate Costs, Keep Everything Lean* — efficient operations without sacrificing capability
+NICKEL: *Never Inflate Costs, Keep Everything Lean*. That goes for tokens as much as instances.
 
 ---
 
@@ -51,8 +59,8 @@ NICKEL: *Never Inflate Costs, Keep Everything Lean* — efficient operations wit
 
 ### 🤝 Let's Connect
 
-Open to **collaboration**, **contract work**, and **knowledge sharing**.  
+Happy to talk about **agentic platform engineering**, **AI guardrails for infrastructure**, or **FinOps**. Open to **collaboration**, **contract work** and **knowledge sharing**.
 
 **Best way to reach me:** [LinkedIn (gregthomson31)](https://www.linkedin.com/in/gregthomson31/)
 
-*Building platforms that are efficient, scalable, and cost-aware.*
+*Building platforms where people and agents ship safely together.*
